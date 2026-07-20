@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "old_atlas": "/Users/jiangmingye/Documents/Codex/2026-07-20/hatch-pet-users-jiangmingye-codex-skills/work/lulu-idle-watermelon-run/references/current-v2-atlas.png",
+  "new_atlas": "/Users/jiangmingye/Documents/Codex/2026-07-20/hatch-pet-users-jiangmingye-codex-skills/work/lulu-idle-watermelon-run/final/spritesheet-watermelon-idle-v2.png",
+  "changed_bbox": [
+    52,
+    31,
+    1290,
+    177
+  ],
+  "changed_pixels": 64669,
+  "rows_1_through_10_byte_identical": true,
+  "old_rows_1_through_10_sha256": "090355d52fd1bf494148825189578e7ecacc760ca82e2bfb053d7b32b0f9e7cd",
+  "new_rows_1_through_10_sha256": "090355d52fd1bf494148825189578e7ecacc760ca82e2bfb053d7b32b0f9e7cd",
+  "idle_neutral_duplicate_matches_frame_0": true,
+  "idle_column_7_transparent": true
+}

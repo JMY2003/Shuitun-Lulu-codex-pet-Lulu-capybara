@@ -1,0 +1,15 @@
+{
+  "visual_qa": "pass",
+  "qa_note": "The calm six-frame hold/raise/bite/chew/satisfied/return idle loop is smoothly registered and clear, with unchanged semantic rows and readable look directions free of blanks, chroma residue, alpha holes, or harmful blur.",
+  "edge_qa": {
+    "status": "pass",
+    "minimum_visible_padding": 33,
+    "required_visible_padding": 32,
+    "minimum_raw_alpha_padding": 31,
+    "raw_alpha_note": "The 31px extent consists only of 1–4/255 Lanczos antialias tails.",
+    "failing_cells": 0
+  },
+  "review_warnings": "accepted: unchanged continuity outliers at 045→067.5 and 247.5→270 show no visible snap or reversal",
+  "repair_rows": [],
+  "repair_notes": []
+}
